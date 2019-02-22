@@ -1,1 +1,1 @@
-Back to [top](https://github.com/rohildshah/standalones/wiki).
+[Top](https://github.com/rohildshah/standalones/wiki/Python)  [Home](https://github.com/rohildshah/standalones/wiki)
