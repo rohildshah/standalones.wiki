@@ -62,5 +62,5 @@ A self-explanatory rock, paper, scissors game where you play against the compute
 ### Python Programs:
 1. Download [python](https://www.python.org/downloads/)
 2. Download this repository as a zip file using the "Clone or Download" button on [this](https://github.com/rohildshah/standalones) page.
-3. Open the .zip file and open any project
+3. Open the .zip file and open any .py project
 4. Go to `Run > Run Project` or hit F5
