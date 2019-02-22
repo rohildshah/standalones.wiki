@@ -1,4 +1,4 @@
-# IDE
+# Platforms
 
 **All of these programs were tested on IDLE (Python), but they _may_ also work on other IDEs.**
 
