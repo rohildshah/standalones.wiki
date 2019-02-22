@@ -1,3 +1,6 @@
+# Platforms
+
+**All of these programs were tested on [Processing 3](https://processing.org/download/), and requires [importing](https://processing.org/tutorials/eclipse/) the Processing libraries for other IDEs.**
 
 
 ### masking:
